@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مضمار الأبطال 3D</title>
+    <meta name="description" content="لعبة تحدي مضمار عوائق ثلاثية الأبعاد" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="game-root">
+      <div class="hud">
+        <div class="hud-panel">
+          <strong>مضمار الأبطال 3D</strong>
+          <span>النقاط: <span id="hud-score" class="hud-value">0</span></span>
+          <span>الصحة: <span id="hud-health" class="hud-value hud-health">100%</span></span>
+        </div>
+      </div>
+      <canvas id="game-canvas"></canvas>
+      <div class="controls-hint">التحكم: الأسهم أو WASD للحركة · المسافة (Space) للقفز</div>
+      <div id="game-overlay" class="overlay">
+        <h2 id="overlay-title">انتهت المرحلة</h2>
+        <p id="overlay-sub"></p>
+        <button id="restart-btn" type="button">إعادة اللعب</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
